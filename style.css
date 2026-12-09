@@ -242,6 +242,7 @@ section {
 .timeline-item.visible.delay-5 { transition-delay: 0.8s; }
 .timeline-item.visible.delay-6 { transition-delay: 0.8s; }
 .timeline-item.visible.delay-7 { transition-delay: 0.8s; }
+.timeline-item.visible.delay-8 { transition-delay: 0.9s; }
 
 .timeline-item::before {
   content: '';
